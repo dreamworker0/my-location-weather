@@ -1,0 +1,7 @@
+{
+  "name": "SkyStream Weather",
+  "description": "사용자 위치 기반 실시간 날씨, 일일 분석, 주간 예보를 제공하는 날씨 대시보드입니다.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
