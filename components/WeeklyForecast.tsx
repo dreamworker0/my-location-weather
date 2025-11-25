@@ -58,7 +58,7 @@ const WeeklyForecast: React.FC<Props> = ({ forecast }) => {
             <div className="w-1/3 flex items-center justify-end space-x-2 md:space-x-4">
               <span className="text-blue-500 dark:text-neo-blue font-black text-xl w-8 text-right">{Math.round(day.minTemp)}°</span>
               <span className="text-gray-400 font-black">/</span>
-              <span className="text-red-500 dark:text-neo-pink font-black text-xl w-8 text-right">{Math.round(day.maxTemp)}°</span>
+              <span className="text-red-500 dark:text-neo-pink font-black text-3xl w-14 text-right">{Math.round(day.maxTemp)}°</span>
             </div>
           </div>
         ))}
